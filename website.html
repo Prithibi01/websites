@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+    <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #333;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #111;
+}
+
+.logo {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #ddd;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a.active {
+    color: #00c6ff;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(to right, #0072ff, #00c6ff);
+    color: white;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background: white;
+    color: #0072ff;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 50px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.page {
+    padding: 60px;
+}
+
+form {
+    max-width: 400px;
+    margin-top: 20px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+form button {
+    padding: 10px;
+    width: 100%;
+    background: #0072ff;
+    color: white;
+    border: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #ccc;
+}
+
+</style>
+<head>
+    <meta charset="UTF-8">
+    <title>Modern Website</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/script.js"></script>
+</head>
+<body>
+
+
+<header>
+    <div class="logo">MySite</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Build Modern Websites</h1>
+    <p>Clean, fast, and responsive web design</p>
+    <button onclick="showAlert()">Get Started</button>
+</section>
+
+<section class="cards">
+    <div class="card">
+        <h3>Responsive</h3>
+        <p>Looks great on all devices.</p>
+    </div>
+    <div class="card">
+        <h3>Modern UI</h3>
+        <p>Clean and minimal design.</p>
+    </div>
+    <div class="card">
+        <h3>Fast</h3>
+        <p>Optimized for performance.</p>
+    </div>
+</section>
+
+<header>
+    <div class="logo">Skills</div>
+    <h1>Skills</h1>
+</header>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+
+<section class="page">
+    <section class="cards">
+    <div class="card">
+        <h3>HTML</h3>
+    </div>
+    <div class="card">
+        <h3>CSS</h3>
+    </div>
+    <div class="card">
+        <h3>JavaScript</h3>
+    </div>
+    <div class="card">
+        <h3>Bootstrap</h3>
+    </div>
+</section>
+</section>
+
+<header>
+    <div class="logo">About Us</div>
+    <h1>About Us</h1>
+</header>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+
+<section class="page">
+    <h3>Short & Modern</h3>
+    <p>
+        We design modern websites using HTML, CSS, JavaScript and Bootstrap.
+        Our focus is simplicity, speed, and user experience.
+        <h3>Creative & Human</h3>
+        <p>
+            We’re a team of designers, builders, and problem-solvers who care deeply about how things work and how they feel. From idea to launch, we create modern digital experiences that are simple, meaningful, and built to last.
+        </p>
+
+    </p>
+</section>
+
+<header>
+    <div class="logo">Contact</div>
+    <h1>Contact</h1>
+</header>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+
+<section class="page">
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 MySite. All rights reserved.</p>
+</footer>
+
+
+
+</body>
+
+</html>
+<html>
+    <body>
+        <script>
+function showAlert() {
+    alert("Welcome to our modern website!");
+}
+</script>
+</body>
+</html>
